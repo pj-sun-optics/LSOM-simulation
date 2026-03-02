@@ -1,0 +1,41 @@
+{
+  "script": "C:\\Users\\NO 1\\Desktop\\sim+event\\lsom_repro\\run_lsom_repro.py",
+  "pipeline": "all",
+  "data_mode": "synthetic",
+  "data_source_used": "synthetic",
+  "doi": "10.21979/N9/RERFQJ",
+  "download_data": true,
+  "download_error": null,
+  "outdir": "C:\\Users\\NO 1\\Desktop\\sim+event\\lsom_repro\\results\\smoke_synthetic_v4",
+  "seed": 42,
+  "config": {
+    "lambda_nm": 638.0,
+    "na_obj": 0.9,
+    "fov_ratio": 0.8,
+    "n_modes_2d": 13,
+    "n_modes_1d": 6,
+    "seed": 42,
+    "n_grid": 96,
+    "k_cut": 1.0,
+    "p_sin": 1500.0,
+    "ref_mode_index": 0,
+    "n_objects": 8,
+    "na_scan_min": 0.9,
+    "na_scan_max": 4.0,
+    "na_scan_steps": 80
+  },
+  "artifacts": {
+    "fig2a_resolution_bound": "C:\\Users\\NO 1\\Desktop\\sim+event\\lsom_repro\\results\\smoke_synthetic_v4\\fig2a_resolution_bound.png",
+    "fig3_lsom_demo": "C:\\Users\\NO 1\\Desktop\\sim+event\\lsom_repro\\results\\smoke_synthetic_v4\\fig3_lsom_demo.png",
+    "fig4_resolution_coeff": "C:\\Users\\NO 1\\Desktop\\sim+event\\lsom_repro\\results\\smoke_synthetic_v4\\fig4_resolution_coeff.png",
+    "metrics_summary": "C:\\Users\\NO 1\\Desktop\\sim+event\\lsom_repro\\results\\smoke_synthetic_v4\\metrics_summary.json"
+  },
+  "events": [
+    "start_pipeline:all",
+    "data_mode:synthetic",
+    "fig2a_written:lsom_repro\\results\\smoke_synthetic_v4\\fig2a_resolution_bound.png",
+    "fig3_written:lsom_repro\\results\\smoke_synthetic_v4\\fig3_lsom_demo.png",
+    "fig4_written:lsom_repro\\results\\smoke_synthetic_v4\\fig4_resolution_coeff.png"
+  ],
+  "elapsed_sec": 2.756978750228882
+}
