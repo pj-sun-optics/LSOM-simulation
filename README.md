@@ -1,4 +1,4 @@
-# LSOM Simulation Reproduction
+﻿# LSOM Simulation Reproduction
 
 使用单入口脚本复现论文正文主结果风格图：
 - Fig.2a（分辨率边界）
@@ -51,9 +51,21 @@ python .\lsom_repro\run_lsom_repro.py --data-mode synthetic --pipeline all --out
 ### Fig.4 风格：分辨率与系数指标
 ![Fig4](results/smoke_synthetic_v4/fig4_resolution_coeff.png)
 
+
+## Citation / Reference
+
+This repository is an independent reproduction/simulation project based on:
+
+- T. Chang, G. Adamo, N. I. Zheludev, *Super-resolution imaging of limited-size objects*, Nature Photonics (2026), https://doi.org/10.1038/s41566-025-01839-2
+- Supplementary Information, https://doi.org/10.1038/s41566-025-01839-2
+
+### Reproduction Disclaimer
+This code is a third-party reimplementation for research/education.
+It is not the official code from the paper authors and may differ from the original experimental pipeline.
 ## 输出文件
 - `fig2a_resolution_bound.png`
 - `fig3_lsom_demo.png`
 - `fig4_resolution_coeff.png`
 - `metrics_summary.json`
 - `run_manifest.json`
+
